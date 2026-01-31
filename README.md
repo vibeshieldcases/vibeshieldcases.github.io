@@ -55,8 +55,4 @@ This project is open-source and free to use for learning and personal projects.
 
 ---
 
-### ❤️ Built with passion for modern UI & clean code
-
-
-## 📂 Project Structure
-
+### ❤️ Built with passion for modern UI & clean 
