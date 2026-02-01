@@ -27,20 +27,42 @@
 
   <!-- NAVBAR -->
   <header class="navbar" id="navbar">
-    <a href="index.html" class="logo">VibeShield<span>Cases</span></a>
     <button class="nav-toggle" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
+    
+    <a href="index.html" class="logo">VibeShield<span>Cases</span></a>
+
     <nav class="nav-links">
       <a href="index.html">Home</a>
       <a href="shop.html">Shop</a>
       <a href="collections.html">Collections</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
+      <!-- Mobile only auth links can stay here if needed, but for now removing desktop text links completely as requested -->
     </nav>
+    
     <div class="nav-icons">
-      <a href="shop.html" aria-label="Search">🔍︎</a>
+      <a href="shop.html" aria-label="Search">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+          <path d="M20 20L17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </a>
       
+      <a href="login.html" aria-label="Account">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+           <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/>
+           <path d="M4 20C4 16 8 14 12 14C16 14 20 16 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </a>
+
+      <a href="#" class="cart-trigger" aria-label="Cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 8L5 20C5 21.1 5.9 22 7 22H17C18.1 22 19 21.1 19 20L19 8M5 8H19M5 8L9 3M19 8L15 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="cart-count"></span>
+      </a>
     </div>
   </header>
 
@@ -148,7 +170,7 @@
         <p class="section-desc">Fresh designs that are flying off the shelf. Grab yours before they're gone.</p>
       </div>
       <div class="trending-grid">
-        <div class="product-card animate-on-scroll" data-delay="0">
+        <div class="product-card animate-on-scroll" data-delay="0" data-price="399" data-order="0">
           <span class="badge">Sale</span>
           <div class="image-wrap">
             <img src="assets/case1.jpg" alt="Customize Your Own Case">
@@ -157,9 +179,9 @@
           <h3>Customize Your Own Case</h3>
           <p class="product-desc">Upload your photo or design. Premium print, lasting quality.</p>
           <p class="price"><span class="old">₹499</span> From ₹399</p>
-          <a href="shop.html" class="view-all-btn">Add to Cart</a>
+          <a href="#" class="view-all-btn add-to-cart-btn">Add to Cart</a>
         </div>
-        <div class="product-card animate-on-scroll" data-delay="100">
+        <div class="product-card animate-on-scroll" data-delay="100" data-price="349" data-order="1">
           <span class="badge">Sale</span>
           <div class="image-wrap">
             <img src="assets/case2.webp" alt="Karma Path">
@@ -168,9 +190,9 @@
           <h3>Karma Path – Minimal Art</h3>
           <p class="product-desc">Zen-inspired minimal design for a calm, focused look.</p>
           <p class="price"><span class="old">₹399</span> From ₹349</p>
-          <a href="shop.html" class="view-all-btn">Add to Cart</a>
+          <a href="#" class="view-all-btn add-to-cart-btn">Add to Cart</a>
         </div>
-        <div class="product-card animate-on-scroll" data-delay="200">
+        <div class="product-card animate-on-scroll" data-delay="200" data-price="349" data-order="2">
           <div class="image-wrap">
             <img src="assets/case3.webp" alt="Hustle Wolf">
             <a href="shop.html" class="buy-overlay">Quick View</a>
@@ -178,9 +200,9 @@
           <h3>Hustle Wolf – Street Case</h3>
           <p class="product-desc">Bold street aesthetic. Stand out in the crowd. Be unique.</p>
           <p class="price">From ₹349</p>
-          <a href="shop.html" class="view-all-btn">Add to Cart</a>
+          <a href="#" class="view-all-btn add-to-cart-btn">Add to Cart</a>
         </div>
-        <div class="product-card animate-on-scroll" data-delay="300">
+        <div class="product-card animate-on-scroll" data-delay="300" data-price="349" data-order="3">
           <span class="badge">Bestseller</span>
           <div class="image-wrap">
             <img src="assets/case4.jpg" alt="Defender Black">
@@ -189,7 +211,7 @@
           <h3>Defender Black – Luxury Case</h3>
           <p class="product-desc">Sleek black finish with premium feel and full protection.</p>
           <p class="price"><span class="old">₹399</span> From ₹349</p>
-          <a href="shop.html" class="view-all-btn">Add to Cart</a>
+          <a href="#" class="view-all-btn add-to-cart-btn">Add to Cart</a>
         </div>
       </div>
       <div class="view-all-wrap">
@@ -367,6 +389,7 @@
     </div>
   </footer>
 
+  <script src="auth.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

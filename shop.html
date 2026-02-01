@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shop – VibeShield Cases</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <div class="offer-strip">
@@ -21,8 +25,12 @@
   </div>
 
   <header class="navbar" id="navbar">
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
     <a href="index.html" class="logo">VibeShield<span>Cases</span></a>
-    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+
     <nav class="nav-links">
       <a href="index.html">Home</a>
       <a href="shop.html" class="active">Shop</a>
@@ -30,9 +38,30 @@
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </nav>
+
     <div class="nav-icons">
-      <a href="shop.html" aria-label="Search">🔍</a>
-      <a href="#" aria-label="Cart">🛒</a>
+      <a href="shop.html" aria-label="Search">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+          <path d="M20 20L17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <a href="login.html" aria-label="Account">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2" />
+          <path d="M4 20C4 16 8 14 12 14C16 14 20 16 20 20" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <a href="#" class="cart-trigger" aria-label="Cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 8L5 20C5 21.1 5.9 22 7 22H17C18.1 22 19 21.1 19 20L19 8M5 8H19M5 8L9 3M19 8L15 3"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="cart-count"></span>
+      </a>
     </div>
   </header>
 
@@ -40,7 +69,8 @@
     <section class="page-hero shop-hero">
       <div class="container animate-on-scroll">
         <h1>Shop Phone Cases</h1>
-        <p class="page-desc">Find the perfect case for your phone. Custom designs, trending prints, and premium protection — all in one place.</p>
+        <p class="page-desc">Find the perfect case for your phone. Custom designs, trending prints, and premium
+          protection — all in one place.</p>
       </div>
     </section>
 
@@ -81,16 +111,16 @@
 
           <div class="shop-grid-wrap">
             <div class="shop-toolbar animate-on-scroll">
-              <p class="shop-count">Showing <strong>12</strong> products</p>
+              <p class="shop-count">Showing <strong class="shop-count-num">8</strong> products</p>
               <select class="shop-sort" aria-label="Sort by">
-                <option>Featured</option>
-                <option>Price: Low to High</option>
-                <option>Price: High to Low</option>
-                <option>Newest</option>
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="newest">Newest</option>
               </select>
             </div>
             <div class="shop-grid">
-              <div class="product-card animate-on-scroll" data-delay="0">
+              <div class="product-card animate-on-scroll" data-delay="0" data-price="399" data-order="0">
                 <span class="badge">Sale</span>
                 <div class="image-wrap">
                   <img src="assets/case1.jpg" alt="Custom Case">
@@ -98,9 +128,9 @@
                 </div>
                 <h3>Customize Your Own Case</h3>
                 <p class="price"><span class="old">₹499</span> From ₹399</p>
-                <a href="#" class="view-all-btn">Add to Cart</a>
+                <a href="#" class="view-all-btn add-to-cart-btn">Add to Cart</a>
               </div>
-              <div class="product-card animate-on-scroll" data-delay="50">
+              <div class="product-card animate-on-scroll" data-delay="50" data-price="349" data-order="1">
                 <span class="badge">Sale</span>
                 <div class="image-wrap">
                   <img src="assets/case2.webp" alt="Karma Path">
@@ -108,18 +138,18 @@
                 </div>
                 <h3>Karma Path – Minimal Art</h3>
                 <p class="price"><span class="old">₹399</span> From ₹349</p>
-                <a href="#" class="view-all-btn">Add to Cart</a>
+                <a href="#" class="view-all-btn add-to-cart-btn">Add to Cart</a>
               </div>
-              <div class="product-card animate-on-scroll" data-delay="100">
+              <div class="product-card animate-on-scroll" data-delay="100" data-price="349" data-order="2">
                 <div class="image-wrap">
                   <img src="assets/case3.webp" alt="Hustle Wolf">
                   <a href="#" class="buy-overlay">Quick View</a>
                 </div>
                 <h3>Hustle Wolf – Street Case</h3>
                 <p class="price">From ₹349</p>
-                <a href="#" class="view-all-btn">Add to Cart</a>
+                <a href="#" class="view-all-btn add-to-cart-btn">Add to Cart</a>
               </div>
-              <div class="product-card animate-on-scroll" data-delay="150">
+              <div class="product-card animate-on-scroll" data-delay="150" data-price="349" data-order="3">
                 <span class="badge">Bestseller</span>
                 <div class="image-wrap">
                   <img src="assets/case4.jpg" alt="Defender Black">
@@ -127,43 +157,43 @@
                 </div>
                 <h3>Defender Black – Luxury</h3>
                 <p class="price"><span class="old">₹399</span> From ₹349</p>
-                <a href="#" class="view-all-btn">Add to Cart</a>
+                <a href="#" class="view-all-btn add-to-cart-btn">Add to Cart</a>
               </div>
-              <div class="product-card animate-on-scroll" data-delay="200">
+              <div class="product-card animate-on-scroll" data-delay="200" data-price="349" data-order="4">
                 <div class="image-wrap">
                   <img src="assets/case5.jpeg" alt="Discipline">
                   <a href="#" class="buy-overlay">Quick View</a>
                 </div>
                 <h3>Discipline #01 – Motivation</h3>
                 <p class="price">From ₹349</p>
-                <a href="#" class="view-all-btn">Add to Cart</a>
+                <a href="#" class="view-all-btn add-to-cart-btn">Add to Cart</a>
               </div>
-              <div class="product-card animate-on-scroll" data-delay="250">
+              <div class="product-card animate-on-scroll" data-delay="250" data-price="349" data-order="5">
                 <div class="image-wrap">
                   <img src="assets/case6.webp" alt="Abstract Flow">
                   <a href="#" class="buy-overlay">Quick View</a>
                 </div>
                 <h3>Abstract Flow – Art Case</h3>
                 <p class="price">From ₹349</p>
-                <a href="#" class="view-all-btn">Add to Cart</a>
+                <a href="#" class="view-all-btn add-to-cart-btn">Add to Cart</a>
               </div>
-              <div class="product-card animate-on-scroll" data-delay="300">
+              <div class="product-card animate-on-scroll" data-delay="300" data-price="349" data-order="6">
                 <div class="image-wrap">
                   <img src="assets/case7.webp" alt="Nature Vibes">
                   <a href="#" class="buy-overlay">Quick View</a>
                 </div>
                 <h3>Nature Vibes – Earth Tones</h3>
                 <p class="price">From ₹349</p>
-                <a href="#" class="view-all-btn">Add to Cart</a>
+                <a href="#" class="view-all-btn add-to-cart-btn">Add to Cart</a>
               </div>
-              <div class="product-card animate-on-scroll" data-delay="350">
+              <div class="product-card animate-on-scroll" data-delay="350" data-price="349" data-order="7">
                 <div class="image-wrap">
                   <img src="assets/case8.webp" alt="Urban Edge">
                   <a href="#" class="buy-overlay">Quick View</a>
                 </div>
                 <h3>Urban Edge – City Life</h3>
                 <p class="price">From ₹349</p>
-                <a href="#" class="view-all-btn">Add to Cart</a>
+                <a href="#" class="view-all-btn add-to-cart-btn">Add to Cart</a>
               </div>
             </div>
             <div class="shop-pagination animate-on-scroll">
@@ -216,6 +246,8 @@
     </div>
   </footer>
 
+  <script src="auth.js"></script>
   <script src="script.js"></script>
 </body>
+
 </html>

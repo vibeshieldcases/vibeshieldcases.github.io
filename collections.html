@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Collections – VibeShield Cases</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <div class="offer-strip">
@@ -19,8 +23,12 @@
   </div>
 
   <header class="navbar" id="navbar">
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
     <a href="index.html" class="logo">VibeShield<span>Cases</span></a>
-    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+
     <nav class="nav-links">
       <a href="index.html">Home</a>
       <a href="shop.html">Shop</a>
@@ -28,9 +36,30 @@
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </nav>
+
     <div class="nav-icons">
-      <a href="shop.html" aria-label="Search">🔍</a>
-      <a href="#" aria-label="Cart">🛒</a>
+      <a href="shop.html" aria-label="Search">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+          <path d="M20 20L17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <a href="login.html" aria-label="Account">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2" />
+          <path d="M4 20C4 16 8 14 12 14C16 14 20 16 20 20" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <a href="#" class="cart-trigger" aria-label="Cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 8L5 20C5 21.1 5.9 22 7 22H17C18.1 22 19 21.1 19 20L19 8M5 8H19M5 8L9 3M19 8L15 3"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="cart-count"></span>
+      </a>
     </div>
   </header>
 
@@ -39,7 +68,8 @@
       <div class="container animate-on-scroll">
         <p class="page-tag">Curated for You</p>
         <h1>Our Collections</h1>
-        <p class="page-desc">From minimal art to bold street style — find the collection that matches your vibe. Each collection is designed with a distinct aesthetic so you can express yourself your way.</p>
+        <p class="page-desc">From minimal art to bold street style — find the collection that matches your vibe. Each
+          collection is designed with a distinct aesthetic so you can express yourself your way.</p>
       </div>
     </section>
 
@@ -53,7 +83,9 @@
             <div class="collection-detail-content">
               <span class="collection-detail-tag">Clean & Calm</span>
               <h2>Minimal Art</h2>
-              <p>Clean lines, subtle prints, and a calm aesthetic. Perfect for those who prefer understated elegance. Our Minimal Art collection features zen-inspired designs, soft gradients, and simple typography that let your phone stand out without shouting.</p>
+              <p>Clean lines, subtle prints, and a calm aesthetic. Perfect for those who prefer understated elegance.
+                Our Minimal Art collection features zen-inspired designs, soft gradients, and simple typography that let
+                your phone stand out without shouting.</p>
               <a href="shop.html?collection=minimal" class="btn btn-primary">Shop Minimal Art</a>
             </div>
           </article>
@@ -65,7 +97,9 @@
             <div class="collection-detail-content collection-detail-content-left">
               <span class="collection-detail-tag">Bold & Edgy</span>
               <h2>Street Style</h2>
-              <p>Bold graphics, urban vibes, and attitude. The Street Style collection is for those who aren't afraid to stand out. Think graffiti-inspired prints, bold typography, and designs that say something. Your phone, your statement.</p>
+              <p>Bold graphics, urban vibes, and attitude. The Street Style collection is for those who aren't afraid to
+                stand out. Think graffiti-inspired prints, bold typography, and designs that say something. Your phone,
+                your statement.</p>
               <a href="shop.html?collection=street" class="btn btn-primary">Shop Street Style</a>
             </div>
           </article>
@@ -77,7 +111,9 @@
             <div class="collection-detail-content">
               <span class="collection-detail-tag">Sophisticated</span>
               <h2>Premium Luxury</h2>
-              <p>Sophisticated finishes and a premium feel. The Premium Luxury collection features sleek blacks, matte textures, and designs that look and feel expensive. Ideal for professionals and anyone who appreciates refined aesthetics.</p>
+              <p>Sophisticated finishes and a premium feel. The Premium Luxury collection features sleek blacks, matte
+                textures, and designs that look and feel expensive. Ideal for professionals and anyone who appreciates
+                refined aesthetics.</p>
               <a href="shop.html?collection=premium" class="btn btn-primary">Shop Premium Luxury</a>
             </div>
           </article>
@@ -89,7 +125,9 @@
             <div class="collection-detail-content collection-detail-content-left">
               <span class="collection-detail-tag">One of a Kind</span>
               <h2>Custom Design</h2>
-              <p>Your photo, your art, your case. Upload any image — a memory, a quote, your pet, or your own design — and we'll print it on a premium case with high-resolution quality. The only limit is your imagination.</p>
+              <p>Your photo, your art, your case. Upload any image — a memory, a quote, your pet, or your own design —
+                and we'll print it on a premium case with high-resolution quality. The only limit is your imagination.
+              </p>
               <a href="shop.html?collection=custom" class="btn btn-primary">Create Custom Case</a>
             </div>
           </article>
@@ -137,6 +175,8 @@
     </div>
   </footer>
 
+  <script src="auth.js"></script>
   <script src="script.js"></script>
 </body>
+
 </html>
