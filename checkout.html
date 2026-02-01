@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout – VibeShield Cases</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="offer-strip">
+    <div class="offer-track">
+      <span>🔥 BUY 2 GET 1 FREE</span>
+      <span>🚚 FREE DELIVERY ON PREPAID ORDERS</span>
+    </div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <a href="index.html" class="logo">VibeShield<span>Cases</span></a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="collections.html">Collections</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-icons">
+      <a href="shop.html" aria-label="Search">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+          <path d="M20 20L17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <a href="login.html" aria-label="Account">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2" />
+          <path d="M4 20C4 16 8 14 12 14C16 14 20 16 20 20" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <a href="#" class="cart-trigger" aria-label="Cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 8L5 20C5 21.1 5.9 22 7 22H17C18.1 22 19 21.1 19 20L19 8M5 8H19M5 8L9 3M19 8L15 3"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="cart-count"></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="page-main checkout-page">
+    <section class="page-hero">
+      <div class="container animate-on-scroll">
+        <p class="page-tag">Complete your order</p>
+        <h1>Checkout</h1>
+        <p class="page-desc">Review your cart and enter delivery details. You must be logged in to place an order.</p>
+      </div>
+    </section>
+
+    <section class="checkout-content">
+      <div class="container">
+        <div id="checkout-login-required" class="checkout-login-required animate-on-scroll" style="display: none;">
+          <div class="auth-box">
+            <p>Please log in to place your order. Your cart will be saved.</p>
+            <a href="login.html?redirect=checkout.html" class="btn btn-primary">Login</a>
+            <a href="signup.html" class="btn btn-outline" style="margin-left: 12px;">Sign up</a>
+          </div>
+        </div>
+        <div id="checkout-form-wrap" class="checkout-form-wrap" style="display: none;">
+          <div class="checkout-layout">
+            <div class="checkout-order animate-on-scroll">
+              <h2>Order summary</h2>
+              <div id="checkout-items" class="checkout-items"></div>
+              <p class="checkout-total"><strong>Total: <span id="checkout-total">₹0</span></strong></p>
+            </div>
+            <div class="checkout-details animate-on-scroll">
+              <h2>Delivery details</h2>
+              <form id="checkout-form" class="auth-form">
+                <div class="form-row">
+                  <label for="checkout-name">Full name *</label>
+                  <input type="text" id="checkout-name" name="name" required placeholder="Your name">
+                </div>
+                <div class="form-row">
+                  <label for="checkout-phone">Phone *</label>
+                  <input type="tel" id="checkout-phone" name="phone" required placeholder="+91 XXXXX XXXXX">
+                </div>
+                <div class="form-row">
+                  <label for="checkout-address">Address *</label>
+                  <textarea id="checkout-address" name="address" rows="3" required
+                    placeholder="Full address for delivery"></textarea>
+                </div>
+                <div class="form-row">
+                  <label for="checkout-city">City / PIN *</label>
+                  <input type="text" id="checkout-city" name="city" required placeholder="City and PIN code">
+                </div>
+                <p class="auth-error" id="checkout-error" role="alert"></p>
+                <button type="submit" class="btn btn-primary btn-full">Place order</button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div id="checkout-empty" class="checkout-empty animate-on-scroll" style="display: none;">
+          <p>Your cart is empty. <a href="shop.html">Continue shopping</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-wave"></div>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="logo">VibeShield<span>Cases</span></a>
+          <p>Premium phone cases that protect and express.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="shop.html">All Cases</a></li>
+            <li><a href="collections.html">Collections</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><a href="mailto:support@vibeshieldcases.com">support@vibeshieldcases.com</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 VibeShield Cases. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script src="auth.js"></script>
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      const Auth = window.VibeShieldAuth;
+      const CART_KEY = 'vibeshield_cart';
+      function getCart() {
+        try {
+          const data = localStorage.getItem(CART_KEY);
+          return data ? JSON.parse(data) : [];
+        } catch { return []; }
+      }
+      function clearCart() {
+        localStorage.removeItem(CART_KEY);
+        if (typeof updateCartUI === 'function') updateCartUI();
+      }
+
+      const loginRequired = document.getElementById('checkout-login-required');
+      const formWrap = document.getElementById('checkout-form-wrap');
+      const emptyEl = document.getElementById('checkout-empty');
+      const user = Auth && Auth.getCurrentUser ? Auth.getCurrentUser() : null;
+      const cart = getCart();
+
+      if (cart.length === 0) {
+        emptyEl.style.display = 'block';
+      } else if (!user) {
+        loginRequired.style.display = 'block';
+      } else {
+        formWrap.style.display = 'block';
+        const itemsEl = document.getElementById('checkout-items');
+        const totalEl = document.getElementById('checkout-total');
+        const total = cart.reduce((sum, i) => sum + i.price * (i.quantity || 1), 0);
+        itemsEl.innerHTML = cart.map(function (i) {
+          return '<div class="checkout-item"><img src="' + i.image + '" alt=""><div><strong>' + i.name + '</strong><span>₹' + (i.price * (i.quantity || 1)).toLocaleString('en-IN') + (i.quantity > 1 ? ' × ' + i.quantity : '') + '</span></div></div>';
+        }).join('');
+        totalEl.textContent = '₹' + total.toLocaleString('en-IN');
+
+        document.getElementById('checkout-form').addEventListener('submit', function (e) {
+          e.preventDefault();
+          const errEl = document.getElementById('checkout-error');
+          errEl.textContent = '';
+          const name = document.getElementById('checkout-name').value.trim();
+          const phone = document.getElementById('checkout-phone').value.trim();
+          const address = document.getElementById('checkout-address').value.trim();
+          const city = document.getElementById('checkout-city').value.trim();
+          if (!name || !phone || !address || !city) {
+            errEl.textContent = 'Please fill all required fields.';
+            return;
+          }
+          Auth.addOrder({
+            userId: user.username,
+            username: user.username,
+            items: cart,
+            total: total,
+            name: name,
+            phone: phone,
+            address: address,
+            city: city,
+          });
+          clearCart();
+          window.location.href = 'index.html?order=success';
+        });
+      }
+    })();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin – Orders – VibeShield Cases</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="offer-strip">
+    <div class="offer-track">
+      <span>Admin – VibeShield Cases</span>
+    </div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <a href="index.html" class="logo">VibeShield<span>Cases</span></a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="collections.html">Collections</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-icons">
+      <a href="shop.html" aria-label="Search">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+          <path d="M20 20L17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <a href="login.html" aria-label="Account">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2" />
+          <path d="M4 20C4 16 8 14 12 14C16 14 20 16 20 20" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <a href="#" class="cart-trigger" aria-label="Cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 8L5 20C5 21.1 5.9 22 7 22H17C18.1 22 19 21.1 19 20L19 8M5 8H19M5 8L9 3M19 8L15 3"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="cart-count"></span>
+      </a>
+    </div>
+  </header>
+  <main class="page-main admin-page">
+    <section class="page-hero">
+      <div class="container animate-on-scroll">
+        <p class="page-tag">Admin panel</p>
+        <h1>All orders</h1>
+        <p class="page-desc">View and manage customer orders. Export credentials to backup user logins.</p>
+      </div>
+    </section>
+
+    <section class="admin-content">
+      <div class="container">
+        <div id="admin-login-required" class="admin-login-required animate-on-scroll" style="display: none;">
+          <div class="auth-box">
+            <p>Admin access required. Please log in as admin.</p>
+            <a href="login.html?redirect=admin.html" class="btn btn-primary">Login</a>
+          </div>
+        </div>
+        <div id="admin-panel" class="admin-panel" style="display: none;">
+          <div class="admin-toolbar animate-on-scroll">
+            <div
+              style="display:flex; justify-content:space-between; align-items:center; width:100%; gap: 16px; flex-wrap: wrap;">
+              <div class="admin-search-wrap">
+                <svg class="admin-search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input type="text" id="admin-search-input" class="admin-search-input"
+                  placeholder="Search orders by ID, Customer...">
+              </div>
+              <div style="display: flex; gap: 12px;">
+                <button type="button" id="admin-export-credentials" class="btn btn-outline"
+                  style="white-space:nowrap;">Export users</button>
+                <button type="button" class="btn btn-outline nav-logout-link"
+                  style="border-color:var(--color-accent); color:var(--color-accent);">Logout</button>
+              </div>
+            </div>
+          </div>
+          <div class="dashboard-stats animate-on-scroll">
+            <div class="stat-card">
+              <span class="stat-label">Total Revenue</span>
+              <span class="stat-value" id="stat-revenue">₹0</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Total Orders</span>
+              <span class="stat-value" id="stat-orders">0</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Active Users</span>
+              <span class="stat-value" id="stat-users">0</span>
+            </div>
+          </div>
+
+          <div class="admin-orders animate-on-scroll">
+            <h2>Recent Orders</h2>
+            <div id="admin-orders-list" class="modern-orders-grid"></div>
+            <div id="admin-no-orders" class="empty-state" style="display: none;">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+              <h3>No orders found</h3>
+              <p>Orders will appear here once customers make a purchase.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-wave"></div>
+    <div class="container">
+      <div class="footer-bottom">© 2026 VibeShield Cases. Admin.</div>
+    </div>
+  </footer>
+
+  <script src="auth.js"></script>
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      const Auth = window.VibeShieldAuth;
+      if (!Auth) {
+        document.getElementById('admin-login-required').style.display = 'block';
+        return;
+      }
+      // Force defaults for local testing
+      if (Auth.loadCredentialsFromFile) Auth.loadCredentialsFromFile();
+
+      const user = Auth.getCurrentUser();
+      if (!user || user.role !== 'admin') {
+        document.getElementById('admin-login-required').style.display = 'block';
+        return;
+      }
+
+      document.getElementById('admin-panel').style.display = 'block';
+      let navUser = document.querySelector('.nav-username');
+      if (navUser) navUser.textContent = user.username;
+
+      const logoutBtn = document.querySelector('.nav-logout-link');
+      if (logoutBtn) {
+        logoutBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          Auth.logout();
+          window.location.href = 'login.html';
+        });
+      }
+
+      function renderDashboard() {
+        const query = (document.getElementById('admin-search-input') || { value: '' }).value.toLowerCase();
+        let orders = Auth.getOrders();
+
+        // Filter logic
+        if (query) {
+          orders = orders.filter(o =>
+            (o.id || '').toLowerCase().includes(query) ||
+            (o.username || '').toLowerCase().includes(query) ||
+            (o.email || '').toLowerCase().includes(query) ||
+            (o.name || '').toLowerCase().includes(query) // Shipping name
+          );
+        }
+
+        const users = Auth.getUsers();
+        const allOrders = Auth.getOrders(); // For stats, use all orders
+
+        // Stats (using allOrders)
+        const totalRevenue = allOrders.reduce((sum, o) => sum + (parseInt(o.total) || 0), 0);
+        document.getElementById('stat-revenue').textContent = '₹' + totalRevenue.toLocaleString('en-IN');
+        document.getElementById('stat-orders').textContent = allOrders.length;
+        document.getElementById('stat-users').textContent = users.length;
+
+        const listEl = document.getElementById('admin-orders-list');
+        const noEl = document.getElementById('admin-no-orders');
+
+        if (orders.length === 0) {
+          listEl.innerHTML = '';
+          noEl.style.display = 'block';
+          if (query) noEl.querySelector('p').textContent = `No orders match "${query}"`;
+          else noEl.querySelector('p').textContent = 'Orders will appear here once customers make a purchase.';
+          return;
+        }
+        noEl.style.display = 'none';
+
+        listEl.innerHTML = orders.map(function (o) {
+          const date = o.date ? new Date(o.date).toLocaleString() : '-';
+          const status = o.status || 'Placed';
+
+          const itemsHtml = (o.items || []).map(function (i) {
+            const imgUrl = i.image || 'images/placeholder-case.webp';
+            return `<li class="moc-item">
+                <img src="${imgUrl}" alt="${i.name}" class="moc-item-img">
+                <div class="moc-item-info">
+                    <div class="moc-order-title" title="${i.name}">${i.name}</div>
+                    <div style="color:#888; margin-bottom:4px;">${i.model || ''}</div>
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <span style="font-weight:700;">₹${(i.price || 0).toLocaleString('en-IN')}</span>
+                        <span style="font-size:12px; color:#666;">x${i.quantity || 1}</span>
+                    </div>
+                </div>
+             </li>`;
+          }).join('');
+
+          return `
+            <div class="modern-order-card" data-id="${o.id}">
+               <div class="moc-header">
+                  <div class="moc-header-info">
+                     <span class="moc-id">${o.id || '-'}</span>
+                     <span class="moc-date">${date}</span>
+                  </div>
+                  <select class="status-select status-${status.toLowerCase()}" onchange="updateOrderStatus('${o.id}', this.value)">
+                      <option value="Placed" ${status === 'Placed' ? 'selected' : ''}>Placed</option>
+                      <option value="Shipped" ${status === 'Shipped' ? 'selected' : ''}>Shipped</option>
+                      <option value="Delivered" ${status === 'Delivered' ? 'selected' : ''}>Delivered</option>
+                      <option value="Cancelled" ${status === 'Cancelled' ? 'selected' : ''}>Cancelled</option>
+                  </select>
+               </div>
+               <div class="moc-body">
+                  <div style="margin-bottom:12px; font-size:14px;">
+                     <strong>Customer:</strong> ${o.username || o.userId || 'Guest'} (${o.email || 'N/A'})
+                  </div>
+                  
+                  <div class="shipping-info-box">
+                      <div class="shipping-info-title">Delivery Details</div>
+                      <div class="shipping-row"><div class="shipping-label">Name:</div><div class="shipping-val">${o.name || '-'}</div></div>
+                      <div class="shipping-row"><div class="shipping-label">Phone:</div><div class="shipping-val">${o.phone || '-'}</div></div>
+                      <div class="shipping-row"><div class="shipping-label">Address:</div><div class="shipping-val">${o.address || '-'}</div></div>
+                      <div class="shipping-row"><div class="shipping-label">Details:</div><div class="shipping-val">${o.city || '-'}, ${o.state || '-'} ${o.zip || ''}</div></div>
+                  </div>
+
+                  <div style="margin-top:16px;">
+                    <ul class="moc-items">${itemsHtml}</ul>
+                  </div>
+               </div>
+               <div class="moc-footer">
+                  <span>Total Amount</span>
+                  <span class="moc-total">₹${(o.total || 0).toLocaleString('en-IN')}</span>
+               </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // Global function for inline onchange
+      window.updateOrderStatus = function (orderId, newStatus) {
+        let orders = Auth.getOrders();
+        const idx = orders.findIndex(o => o.id === orderId);
+        if (idx !== -1) {
+          orders[idx].status = newStatus;
+          localStorage.setItem(Auth.ORDERS_KEY, JSON.stringify(orders));
+          renderDashboard(); // Re-render to update classes/colors
+        }
+      };
+
+      // Search Handler
+      const searchInput = document.getElementById('admin-search-input');
+      if (searchInput) {
+        searchInput.addEventListener('input', renderDashboard);
+      }
+      renderDashboard();
+
+      const exportBtn = document.getElementById('admin-export-credentials');
+      if (exportBtn) {
+        exportBtn.addEventListener('click', function () {
+          const users = Auth.getUsers();
+          const lines = ['# VibeShield Cases - User credentials (exported)', '# Format: username,password,role', ''];
+          users.forEach(function (u) {
+            lines.push([u.username, u.password || '', u.role || 'customer'].join(','));
+          });
+          const blob = new Blob([lines.join('\n')], { type: 'text/plain' });
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = 'credentials.txt';
+          a.click();
+          URL.revokeObjectURL(a.href);
+        });
+      }
+    })();
+  </script>
+</body>
+
+</html>

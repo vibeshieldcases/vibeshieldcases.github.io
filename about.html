@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Us – VibeShield Cases</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <div class="offer-strip">
@@ -19,8 +23,12 @@
   </div>
 
   <header class="navbar" id="navbar">
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
     <a href="index.html" class="logo">VibeShield<span>Cases</span></a>
-    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+
     <nav class="nav-links">
       <a href="index.html">Home</a>
       <a href="shop.html">Shop</a>
@@ -28,9 +36,30 @@
       <a href="about.html" class="active">About</a>
       <a href="contact.html">Contact</a>
     </nav>
+
     <div class="nav-icons">
-      <a href="shop.html" aria-label="Search">🔍</a>
-      <a href="#" aria-label="Cart">🛒</a>
+      <a href="shop.html" aria-label="Search">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+          <path d="M20 20L17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <a href="login.html" aria-label="Account">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2" />
+          <path d="M4 20C4 16 8 14 12 14C16 14 20 16 20 20" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <a href="#" class="cart-trigger" aria-label="Cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 8L5 20C5 21.1 5.9 22 7 22H17C18.1 22 19 21.1 19 20L19 8M5 8H19M5 8L9 3M19 8L15 3"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="cart-count"></span>
+      </a>
     </div>
   </header>
 
@@ -39,7 +68,8 @@
       <div class="container animate-on-scroll">
         <p class="page-tag">Our Story</p>
         <h1>About VibeShield Cases</h1>
-        <p class="page-desc">We believe your phone case should protect your device and express who you are. That's why we started VibeShield — to bring premium protection and personal style together.</p>
+        <p class="page-desc">We believe your phone case should protect your device and express who you are. That's why
+          we started VibeShield — to bring premium protection and personal style together.</p>
       </div>
     </section>
 
@@ -48,9 +78,13 @@
         <div class="about-story-grid">
           <div class="about-story-content animate-on-scroll">
             <h2>From a Simple Idea to 1,00,000+ Happy Customers</h2>
-            <p>VibeShield Cases was born from a simple observation: most phone cases were either boring and protective, or stylish but flimsy. We wanted to change that.</p>
-            <p>We started small — a small team, a passion for design, and a commitment to quality. Today, we've protected over 1,00,000 phones across India with cases that don't just look good; they last.</p>
-            <p>Every case we make is designed with care. We use premium materials, high-resolution printing, and rigorous quality checks so you get a product you can trust. Whether you choose a custom design or one of our curated collections, we're here to help you express yourself.</p>
+            <p>VibeShield Cases was born from a simple observation: most phone cases were either boring and protective,
+              or stylish but flimsy. We wanted to change that.</p>
+            <p>We started small — a small team, a passion for design, and a commitment to quality. Today, we've
+              protected over 1,00,000 phones across India with cases that don't just look good; they last.</p>
+            <p>Every case we make is designed with care. We use premium materials, high-resolution printing, and
+              rigorous quality checks so you get a product you can trust. Whether you choose a custom design or one of
+              our curated collections, we're here to help you express yourself.</p>
           </div>
           <div class="about-story-visual animate-on-scroll" data-delay="100">
             <img src="assets/case1.jpg" alt="VibeShield quality">
@@ -73,22 +107,26 @@
           <div class="value-card animate-on-scroll" data-delay="0">
             <div class="value-icon">🎯</div>
             <h3>Quality First</h3>
-            <p>We never compromise on materials or print quality. Every case is tested for fit, durability, and finish before it reaches you.</p>
+            <p>We never compromise on materials or print quality. Every case is tested for fit, durability, and finish
+              before it reaches you.</p>
           </div>
           <div class="value-card animate-on-scroll" data-delay="100">
             <div class="value-icon">🎨</div>
             <h3>Your Style, Your Way</h3>
-            <p>From custom photos to curated designs, we give you the freedom to express yourself. Your phone, your vibe.</p>
+            <p>From custom photos to curated designs, we give you the freedom to express yourself. Your phone, your
+              vibe.</p>
           </div>
           <div class="value-card animate-on-scroll" data-delay="200">
             <div class="value-icon">🤝</div>
             <h3>Customer First</h3>
-            <p>We're here to help. Fast delivery, easy returns, and a support team that actually responds. Your satisfaction is our priority.</p>
+            <p>We're here to help. Fast delivery, easy returns, and a support team that actually responds. Your
+              satisfaction is our priority.</p>
           </div>
           <div class="value-card animate-on-scroll" data-delay="300">
             <div class="value-icon">🌱</div>
             <h3>Sustainable Choices</h3>
-            <p>We're moving toward eco-friendly packaging and materials. Small steps, big impact — for the planet and for you.</p>
+            <p>We're moving toward eco-friendly packaging and materials. Small steps, big impact — for the planet and
+              for you.</p>
           </div>
         </div>
       </div>
@@ -99,7 +137,9 @@
         <div class="section-header animate-on-scroll">
           <p class="section-tag">Behind the Scenes</p>
           <h2>Our Mission</h2>
-          <p class="section-desc">We're a team of designers, engineers, and customer lovers who believe that everyone deserves a phone case that's both tough and beautiful. Our mission is simple: protect more phones, spread more style, and keep our customers at the heart of everything we do.</p>
+          <p class="section-desc">We're a team of designers, engineers, and customer lovers who believe that everyone
+            deserves a phone case that's both tough and beautiful. Our mission is simple: protect more phones, spread
+            more style, and keep our customers at the heart of everything we do.</p>
         </div>
         <div class="about-mission-stats animate-on-scroll">
           <div class="mission-stat">
@@ -160,6 +200,8 @@
     </div>
   </footer>
 
+  <script src="auth.js"></script>
   <script src="script.js"></script>
 </body>
+
 </html>
